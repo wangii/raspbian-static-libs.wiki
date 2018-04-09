@@ -11,3 +11,4 @@ Release date: 2018-03-13
 - mpg123: 1.25.10
 - lame: 3.100
 - openal-soft: 1.18.2
+- json-c: 0.13.1-20180305
