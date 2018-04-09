@@ -1,0 +1,3 @@
+- get from sf.net
+- autoconf
+- ./configure --prefix=/home/pi/libs --disable-decoder --enable-static
