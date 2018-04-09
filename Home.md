@@ -1,3 +1,10 @@
+## Base OS:
+```
+Raspbian Stretch Lite
+Minimal image based on Debian Stretch
+Version: March 2018
+Release date: 2018-03-13
+```
 
 ## packages:
 - curl: 7.59.0
