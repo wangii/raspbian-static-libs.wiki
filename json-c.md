@@ -1,0 +1,4 @@
+- obtain from github
+- checkout json-c-0.13.1-20180305
+- sh autogen.sh
+- ./configure --prefix=/home/pi/libs
