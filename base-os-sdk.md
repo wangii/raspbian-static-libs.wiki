@@ -11,3 +11,6 @@ rsync -rzLR --safe-links \
       pi@raspberrypi:/lib/arm-linux-gnueabihf \
       sysroot/
 ```
+- modify /usr/lib/arm-linux-gnueabihf/{libc, libpthread}.so, change the absolute paths to relative ones.
+- package to zip:
+`zip -q -r -9 raspbian-sdk.zip raspbian-sdk`
