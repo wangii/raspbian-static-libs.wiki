@@ -12,3 +12,4 @@ Release date: 2018-03-13
 - lame: 3.100
 - openal-soft: 1.18.2
 - json-c: 0.13.1-20180305
+- wiringpi: 2.46
