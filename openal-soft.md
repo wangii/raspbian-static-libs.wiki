@@ -1,3 +1,4 @@
+- sudo apt-get install libasound2-dev
 - git clone from github
 - checkout openal-soft-1.18.2
 - cmake ../openal-soft -DALSOFT_EXAMPLES=OFF -DLIBTYPE=STATIC -DALSOFT_EMBED_HRTF_DATA=ON -DALSOFT_UTILS=OFF -DALSOFT_NO_CONFIG_UTIL=OFF -DCMAKE_INSTALL_PREFIX=/home/pi/libs
